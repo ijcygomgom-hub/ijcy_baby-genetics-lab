@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>우리 아기 유전 연구소 | 임준출육</title>
+<style>
+:root{--iv:#F8F7F3;--mint:#A8C9BE;--lav:#C4B5DD;--deep:#30483F;--wh:#fff;--mint2:#e4f0ec;--lav2:#efe9f7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--iv);color:var(--deep);font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.6;font-size:15px}
+.app{max-width:680px;margin:0 auto;padding:16px 14px 40px}
+.hero{display:flex;align-items:center;gap:12px;background:var(--wh);border-radius:18px;padding:14px 16px;border:1.5px solid var(--mint)}
+.hero svg{width:64px;height:64px;flex:none}
+.hero h1{font-size:20px;margin:0}
+.hero p{margin:2px 0 0;font-size:13px;opacity:.85}
+.prog{margin:14px 0}
+.prog .lb{display:flex;justify-content:space-between;font-size:12px;font-weight:700;margin-bottom:6px}
+.prog .tr{height:8px;background:var(--mint2);border-radius:8px;overflow:hidden}
+.prog .tr i{display:block;height:100%;background:linear-gradient(90deg,var(--mint),var(--lav));transition:width .3s}
+.card{background:var(--wh);border-radius:16px;padding:16px;margin-bottom:12px;border:1px solid #e6e3da}
+.card h2,.card h3{margin:0 0 8px;font-size:16px}
+.cols{display:grid;gap:12px}
+@media(min-width:600px){.cols{grid-template-columns:1fr 1fr}}
+.mom{border-top:5px solid var(--mint)}.dad{border-top:5px solid var(--lav)}
+label{display:block;font-size:13px;font-weight:700;margin:10px 0 4px}
+select,input[type=number]{width:100%;padding:11px 10px;border:1.5px solid #d9d6cb;border-radius:10px;font-size:16px;background:#fff;color:var(--deep);font-family:inherit}
+select:focus,input:focus{outline:2px solid var(--mint);border-color:var(--mint)}
+.sm{font-size:12.5px;opacity:.85}
+.chk{display:flex;gap:8px;align-items:flex-start;font-size:13px;font-weight:400;margin-top:10px}
+.chk input{margin-top:4px}
+.nav{display:flex;gap:10px;margin-top:14px}
+.btn{flex:1;padding:13px;border:0;border-radius:12px;font-size:15px;font-weight:700;background:var(--mint);color:var(--deep);cursor:pointer;font-family:inherit}
+.btn.alt{background:var(--lav)}.btn.ghost{background:#fff;border:1.5px solid var(--mint)}
+.notice{background:var(--mint2);border-radius:12px;padding:10px 12px;font-size:12.5px;margin-top:10px}
+.chip{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:20px;margin-left:6px;vertical-align:middle}
+.sci{background:var(--mint)}.fun{background:var(--lav)}
+.zone{border-radius:16px;padding:12px;margin:14px 0}
+.zone.s{background:var(--mint2)}.zone.f{background:var(--lav2)}
+.zone>h2{font-size:17px;margin:0 0 10px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{border-bottom:1px solid #e6e3da;padding:7px 6px;text-align:left}
+th{background:var(--iv);font-size:12.5px}
+.combo{background:var(--iv);border-radius:10px;padding:8px 10px;margin:8px 0}
+.ct{font-size:12.5px;font-weight:700;margin-bottom:4px}
+.pr{display:flex;align-items:center;gap:8px;font-size:13px;margin:3px 0}
+.pr span{width:64px;flex:none}.pr b{width:48px;text-align:right;flex:none}
+.bar{flex:1;height:10px;background:#e8e5db;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--mint)}
+.na{background:#fff7e0;border-radius:10px;padding:9px 11px;font-size:13px;margin:6px 0}
+.tip{font-size:12.5px;background:var(--lav2);border-radius:10px;padding:8px 10px;margin-top:8px}
+.imag{border:2px dashed var(--lav);border-radius:12px;padding:10px 12px;font-size:13.5px;background:#fff}
+.brand{text-align:center;margin-top:14px;padding-top:12px;border-top:1.5px solid var(--mint);font-size:13px;font-weight:700;letter-spacing:.5px}
+ol.ref{font-size:12px;padding-left:18px;margin:6px 0}
+#report{background:var(--iv);padding:14px;border-radius:14px}
+.rt{text-align:center;margin-bottom:6px}.rt h2{font-size:19px;margin:0}
+.chat{display:block;text-align:center;margin-top:18px;padding:12px;border-radius:12px;background:var(--wh);border:1.5px solid var(--lav);color:var(--deep);font-weight:700;font-size:14px;text-decoration:none}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+a.chat{display:block;text-align:center;text-decoration:none;margin-top:8px;padding:13px;border-radius:12px;font-size:15px;font-weight:700;background:var(--deep);color:#fff}
+</style>
+</head>
+<body>
+<div class="app">
+ <div class="hero">
+  <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="30" r="17" fill="#FFE8D6"/><path d="M25 26q15-18 30 0q-6-6-15-6t-15 6z" fill="#30483F"/><circle cx="34" cy="32" r="2" fill="#30483F"/><circle cx="46" cy="32" r="2" fill="#30483F"/><circle cx="34" cy="32" r="5.5" fill="none" stroke="#30483F" stroke-width="1"/><circle cx="46" cy="32" r="5.5" fill="none" stroke="#30483F" stroke-width="1"/><path d="M36 39q4 3 8 0" stroke="#30483F" stroke-width="1.5" fill="none"/><path d="M18 79v-12q0-15 22-15t22 15v12z" fill="#fff" stroke="#A8C9BE" stroke-width="2"/><path d="M40 52v27" stroke="#C4B5DD" stroke-width="2"/></svg>
+  <div><h1>🧬 우리 아기 유전 연구소</h1><p>엄마와 아빠를 닮은 우리 아기는 어떤 모습일까요?</p></div>
+ </div>
+ <div class="prog"><div class="lb"><span id="stl"></span><span>🔬 🧪</span></div><div class="tr"><i id="pb"></i></div></div>
+ <div id="view"></div>
+ <a class="chat" href="https://open.kakao.com/o/gRFpJQdi" target="_blank" rel="noopener">💬 임준출육 채팅방 바로가기</a>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const S={step:0,sex:'',mh:'',fh:'',fam:false,m:{},f:{},ma:{},fa:{}};
+const STEPS=['기본 정보 입력','기본 유전 정보 입력','엄마의 외모 특징 입력','아빠의 외모 특징 입력','유전 분석 결과 확인'];
+const U='잘 모르겠음 / 선택 안 함';
+const TR=[
+['eye','눈',['무쌍','속쌍','겉쌍']],
+['bridge','콧대',['낮은 편','보통','높은 편']],
+['tip','코끝',['둥근형','뾰족한형','기타']],
+['face','얼굴형',['둥근형','계란형','각진형','긴 얼굴형']],
+['hair','머리카락',['직모','반곱슬','곱슬']],
+['dimple','보조개',['있음','없음']],
+['lobe','귓불',['붙은형','떨어진형','중간형']],
+['ec','눈동자 색상',['검정','짙은 갈색','갈색','연갈색·헤이즐','녹색','파랑·회색']],
+['hc','머리카락 색상',['검정','짙은 갈색','갈색','밝은 갈색','금발','붉은색']]];
+const FACT={
+eye:'쌍꺼풀 형태는 여러 유전자와 발달 환경의 영향을 받는 것으로 알려져 있어, 단순한 우성·열성으로 설명되지 않아요.',
+bridge:'코의 모양은 얼굴뼈·연골 구조와 관련된 여러 유전자가 함께 영향을 주는 다인자 특성이에요.',
+tip:'코끝 모양도 여러 유전자와 성장 환경이 함께 만드는 특성이라 부모 모습으로 확정하기 어려워요.',
+face:'얼굴형은 두개안면 구조에 관여하는 다수의 유전자와 성장 과정의 영향을 받아요.',
+hair:'머리카락의 곱슬 정도는 여러 유전자의 영향을 받으며, 아기 때와 성장 후 모습이 달라지기도 해요.',
+dimple:'보조개는 예전에 단순 우성 형질로 소개되곤 했지만, 현재는 그렇게 단순하지 않다고 알려져 있어요.',
+lobe:'귓불 모양도 예전엔 단순 우성·열성으로 가르치곤 했지만, 실제로는 연속적으로 나타나는 특성에 가까워요.',
+ec:'눈동자 색은 OCA2, HERC2 등 여러 유전자가 관여하는 다인자 특성이라 부모 색으로 확정하기 어렵고, 신생아기에 색이 변하기도 해요.',
+hc:'머리카락 색은 멜라닌의 종류와 양을 조절하는 여러 유전자의 영향을 받고, 자라면서 변할 수 있어요.'};
+const pc=v=>Math.round(v*1000)/10+'%';
+const r1=v=>Math.round(v*10)/10;
+function opt(list,val,u){return `<option value="">${u||U}</option>`+list.map(o=>{const [v,l]=Array.isArray(o)?o:[o,o];return `<option value="${v}"${val===v?' selected':''}>${l}</option>`}).join('')}
+function sel(p,label,list,val,u){return `<label>${label}</label><select data-p="${p}">${opt(list,val,u)}</select>`}
+function setP(p,v){const k=p.split('.');let o=S;for(let i=0;i<k.length-1;i++)o=o[k[i]];o[k[k.length-1]]=v}
+document.addEventListener('change',e=>{const p=e.target.dataset&&e.target.dataset.p;if(p)setP(p,e.target.type==='checkbox'?e.target.checked:e.target.value)});
+document.addEventListener('input',e=>{const p=e.target.dataset&&e.target.dataset.p;if(p&&e.target.type==='number')setP(p,e.target.value)});
+
+/* ---------- 유전 계산 엔진 ---------- */
+function dist(g1,g2,ph){const r={};for(const a of g1)for(const b of g2){const p=ph(a+b);r[p]=(r[p]||0)+.25}return r}
+const ABO={G:{A:['AA','AO'],B:['BB','BO'],AB:['AB'],O:['OO']},ph:g=>{const a=g.includes('A'),b=g.includes('B');return a&&b?'AB형':a?'A형':b?'B형':'O형'}};
+const RH={G:{'+':['DD','Dd'],'-':['dd']},ph:g=>g.includes('D')?'Rh+ (양성)':'Rh- (음성)'};
+const WAX={G:{wet:['GG','GA'],dry:['AA']},ph:g=>g.includes('G')?'젖은 귀지':'마른 귀지'};
+const bars=d=>Object.entries(d).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="pr"><span>${k}</span><div class="bar"><i style="width:${v*100}%"></i></div><b>${pc(v)}</b></div>`).join('');
+const card=(t,b)=>`<div class="card"><h3>${t}</h3>${b}</div>`;
+const NA=m=>`<div class="na">⚠️ 분석 불가 · ${m}</div>`;
+function mend(title,m,f,E,fact){
+ if(!m||!f)return card(title,NA('엄마와 아빠 정보를 모두 입력하면 분석할 수 있어요.'));
+ const un=new Set(),cs=[];
+ for(const a of E.G[m])for(const b of E.G[f]){const d=dist(a,b,E.ph);Object.keys(d).forEach(k=>un.add(k));cs.push(`<div class="combo"><div class="ct">엄마 ${a} × 아빠 ${b}</div>${bars(d)}</div>`)}
+ const amb=E.G[m].length*E.G[f].length>1;
+ return card(title,`<p>가능한 결과: <b>${[...un].join(' · ')}</b></p>`+(amb?`<p class="sm">입력한 표현형만으로는 부모의 유전자형을 확정할 수 없어요. 임의의 확률을 쓰지 않고, 가능한 유전자형 조합별 조건부 확률을 보여 드려요.</p>`:'')+cs.join('')+`<div class="tip">💡 ${fact}</div>`);
+}
+function heightCard(){
+ const m=+S.mh,f=+S.fh;
+ if(!(m>=100&&m<=230&&f>=100&&f<=230))return card('예상 성인 키',NA('엄마와 아빠의 키를 모두 입력해 주세요.'));
+ const bm=(f+m+13)/2,gl=(f+m-13)/2;
+ const row=(n,v)=>`<tr><td>${n}</td><td><b>${r1(v)} cm</b></td><td>${r1(v-8.5)} ~ ${r1(v+8.5)} cm</td></tr>`;
+ return card('예상 성인 키',`<table><tr><th>아기 성별</th><th>중간부모키 예측</th><th>흔히 쓰는 범위(±8.5cm)</th></tr>${S.sex!=='f'?row('아들',bm):''}${S.sex!=='m'?row('딸',gl):''}</table><p class="sm">아들: (아빠 키 + 엄마 키 + 13) ÷ 2 / 딸: (아빠 키 + 엄마 키 − 13) ÷ 2</p><div class="tip">💡 키는 유전의 영향이 크지만 영양, 수면, 질환 등 환경 요인도 영향을 줘서 실제 성인 키와 차이가 날 수 있어요.</div>`);
+}
+function cvdRows(pm,pf){
+ const son=`<tr><td>아들</td><td>${pc(pm)}</td><td>해당 없음</td><td>${pc(1-pm)}</td></tr>`;
+ const dau=`<tr><td>딸</td><td>${pc(pm*pf)}</td><td>${pc(pm*(1-pf)+(1-pm)*pf)}</td><td>${pc((1-pm)*(1-pf))}</td></tr>`;
+ return `<table><tr><th>구분</th><th>색각이상</th><th>보인자</th><th>일반</th></tr>${S.sex!=='f'?son:''}${S.sex!=='m'?dau:''}</table>`;
+}
+function cvdCard(){
+ const mm=S.m.cvd,ff=S.f.cvd;
+ if(!mm||!ff)return card('적록색각이상 유전 정보',NA('엄마의 색각·보인자 여부와 아빠의 색각 여부를 입력해 주세요.'));
+ const pf=ff==='a'?1:0;let b='';
+ if(mm==='u'){
+  b=`<p class="sm">엄마의 보인자 여부를 모르면 확정적인 확률을 드릴 수 없어요. 아래는 가정별 조건부 결과예요.</p><div class="combo"><div class="ct">가정 ① 엄마가 보인자가 아닌 경우</div>${cvdRows(0,pf)}</div><div class="combo"><div class="ct">가정 ② 엄마가 보인자인 경우</div>${cvdRows(.5,pf)}</div>`;
+ }else{
+  const pm={n:0,c:.5,a:1}[mm];
+  b=`<div class="combo"><div class="ct">엄마: ${{n:'보인자 아님 확인',c:'보인자',a:'색각이상'}[mm]} × 아빠: ${ff==='a'?'색각이상':'정상'}</div>${cvdRows(pm,pf)}</div>`;
+ }
+ if(S.fam)b+=`<p class="sm">외가 쪽 색각이상 가족력이 있다면 엄마가 보인자일 수 있어 확인이 도움이 돼요. 다만 가족력만으로 확률을 계산할 수는 없어, 안과 검사나 유전자 검사를 권해요.</p>`;
+ return card('적록색각이상 유전 정보',b+`<div class="tip">💡 적록색각이상 유전자는 X염색체에 있는 열성 유전자라 남아에게서 더 흔해요. 보인자 딸은 대부분 색각이 정상이에요.</div>`);
+}
+
+/* ---------- 외모 탐구(참고·상상) ---------- */
+function look(){
+ const rows=TR.map(([k,l])=>`<tr><td>${l}</td><td>${S.ma[k]||'-'}</td><td>${S.fa[k]||'-'}</td></tr>`).join('');
+ const tips=[],ph=[];
+ TR.forEach(([k,l],i)=>{const a=S.ma[k],b=S.fa[k];
+  if(a&&b){tips.push(`<tr><td>${l}</td><td>${a===b?`두 분 모두 <b>${a}</b> · 같은 특징이 나타날 수 있어요.`:`엄마 <b>${a}</b>, 아빠 <b>${b}</b> · 한쪽을 닮거나 중간 모습일 수 있어요.`}</td></tr>`);ph.push(`${l}은 ${i%2?'아빠':'엄마'}를 닮은 <b>${i%2?b:a}</b>`)}
+  else tips.push(`<tr><td>${l}</td><td class="sm">정보가 부족해 비교할 수 없어요.</td></tr>`)});
+ const facts=TR.filter(([k])=>S.ma[k]&&S.fa[k]).map(([k,l])=>`<li><b>${l}</b> · ${FACT[k]}</li>`).join('');
+ return card('엄마와 아빠의 외모 특징 비교',`<table><tr><th>항목</th><th>엄마</th><th>아빠</th></tr>${rows}</table>`)
+ +card('우리 아기에게 나타날 수 있는 특징',`<table>${tips.join('')}</table><p class="sm">외모 특징은 여러 유전자와 환경의 영향을 받아 확률로 계산하지 않았고, 실제 모습을 예측하지 않아요.</p>`)
+ +card('항목별 유전학 상식',facts?`<ul class="sm" style="padding-left:18px;margin:0">${facts}</ul>`:NA('엄마와 아빠 모두 선택한 항목이 없어요.'))
+ +`<div class="imag">🎈 <b>상상 콘텐츠</b> (실제 유전학적 예측이 아니에요)<br>${ph.length?'상상 속 우리 아기는 '+ph.join(', ')+' 모습일지도 몰라요.':'외모 특징을 선택하면 상상 속 우리 아기 이야기를 들려드려요.'}</div>`;
+}
+
+/* ---------- 화면 ---------- */
+function view(){
+ $('#stl').textContent='STEP 0'+(S.step+1)+' · '+STEPS[S.step];$('#pb').style.width=(S.step+1)*20+'%';
+ let h='';
+ if(S.step===0){
+  h=`<div class="card"><h2>👶 기본 정보</h2>${sel('sex','아기 성별(알고 있다면)',[['m','아들'],['f','딸']],S.sex,'아직 모름')}<div class="cols"><div><label>👩 엄마 키 (cm)</label><input type="number" inputmode="decimal" data-p="mh" value="${S.mh}" placeholder="예: 160"></div><div><label>👨 아빠 키 (cm)</label><input type="number" inputmode="decimal" data-p="fh" value="${S.fh}" placeholder="예: 175"></div></div><div class="notice">🔒 입력한 정보는 서버로 전송·저장되지 않고 이 브라우저 안에서만 처리돼요. 모든 항목은 선택 입력이며, 입력하지 않은 항목은 분석에서 제외돼요.</div></div>`;
+ }else if(S.step===1){
+  const col=(w,c,n,e)=>`<div class="card ${c}"><h2>${e} ${n}</h2>${sel(w+'.abo','ABO 혈액형',['A','B','AB','O'],S[w].abo)}${sel(w+'.rh','Rh 혈액형',[['+','Rh+ (양성)'],['-','Rh- (음성)']],S[w].rh)}${w==='m'?sel('m.cvd','적록색각이상',[['n','정상 (보인자 아님 확인)'],['c','보인자'],['a','색각이상'],['u','정상이나 보인자 여부 모름']],S.m.cvd):sel('f.cvd','적록색각이상',[['n','정상'],['a','색각이상']],S.f.cvd)}${sel(w+'.wax','귀지 유형',[['wet','젖은 귀지 (끈적)'],['dry','마른 귀지 (건조)']],S[w].wax)}</div>`;
+  h=`<div class="cols">${col('m','mom','엄마','👩')}${col('f','dad','아빠','👨')}</div><div class="card"><label class="chk"><input type="checkbox" data-p="fam" ${S.fam?'checked':''}> 외가(엄마 쪽) 가족 중 색각이상이 있는 분이 있어요</label></div>`;
+ }else if(S.step===2||S.step===3){
+  const w=S.step===2?'ma':'fa',mom=S.step===2;
+  h=`<div class="card ${mom?'mom':'dad'}"><h2>${mom?'👩 엄마':'👨 아빠'}의 외모 특징</h2>${TR.map(([k,l,o])=>sel(w+'.'+k,l,o,S[w][k])).join('')}</div>`;
+ }else h=result();
+ if(S.step<4)h+=`<div class="nav">${S.step?'<button class="btn ghost" data-go="-1">← 이전</button>':''}<button class="btn" data-go="1">${S.step===3?'🧬 분석하기':'다음 →'}</button></div>`;
+ $('#view').innerHTML=h;window.scrollTo({top:0,behavior:'smooth'});
+}
+function result(){
+ const ab={A:'A',B:'B',AB:'AB',O:'O'},rh={'+':'Rh+','-':'Rh-'},cv={n:'정상',c:'보인자',a:'색각이상',u:'정상(보인자 여부 모름)'},wx={wet:'젖은 귀지',dry:'마른 귀지'};
+ const v=(o,k,x)=>o[k]?x[o[k]]:'-',sx={'':'모름',m:'아들',f:'딸'}[S.sex];
+ const sum=`<table><tr><th>항목</th><th>엄마</th><th>아빠</th></tr><tr><td>키</td><td>${S.mh?S.mh+' cm':'-'}</td><td>${S.fh?S.fh+' cm':'-'}</td></tr><tr><td>ABO</td><td>${v(S.m,'abo',ab)}</td><td>${v(S.f,'abo',ab)}</td></tr><tr><td>Rh</td><td>${v(S.m,'rh',rh)}</td><td>${v(S.f,'rh',rh)}</td></tr><tr><td>적록색각</td><td>${v(S.m,'cvd',cv)}</td><td>${v(S.f,'cvd',cv)}</td></tr><tr><td>귀지</td><td>${v(S.m,'wax',wx)}</td><td>${v(S.f,'wax',wx)}</td></tr></table><p class="sm">아기 성별: ${sx}</p>`;
+ return `<div id="report"><div class="rt"><div style="font-size:30px">🧬</div><h2>우리 아기 유전 분석 리포트</h2><div class="sm">우리 아기 유전 연구소</div></div>
+ ${card('엄마와 아빠의 입력 정보 요약',sum)}
+ <div class="zone s"><h2>🔬 과학적 근거 기반 분석<span class="chip sci">유전학 원리</span></h2>
+ ${mend('가능한 ABO 혈액형',S.m.abo,S.f.abo,ABO,'ABO 혈액형은 A·B·O 세 대립유전자 중 부모에게서 하나씩 받아 결정돼요. A와 B는 O에 대해 우성이고, A와 B는 서로 함께 나타나요(공우성).')}
+ ${mend('가능한 Rh 혈액형',S.m.rh,S.f.rh,RH,'Rh 음성(RhD 음성)은 보통 RHD 유전자의 기능이 없는 열성 형질로 알려져 있어요. 드물게 예외가 있을 수 있어요.')}
+ ${heightCard()}${cvdCard()}
+ ${mend('귀지 유형 관련 정보',S.m.wax,S.f.wax,WAX,'귀지 유형은 ABCC11 유전자의 변이(c.538G>A)와 관련돼요. A 대립유전자를 두 개 가지면 마른 귀지, G 대립유전자가 하나라도 있으면 젖은 귀지가 나타나요.')}
+ </div>
+ <div class="zone f"><h2>🎈 우리 아기 외모 탐구<span class="chip fun">참고·상상</span></h2>${look()}</div>
+ ${card('분석의 한계 및 참고사항',`<ul class="sm" style="padding-left:18px;margin:0"><li>이 리포트는 교육·참고용이며 질환 진단이나 유전자 검사를 대체할 수 없어요.</li><li>혈액형 등은 드문 예외(특수 유전자형, 돌연변이 등)가 있을 수 있어요.</li><li>외모 특징은 여러 유전자와 환경의 영향을 받아 실제 아기의 모습을 예측하지 않아요.</li><li>걱정되는 점은 의료진·유전상담 전문가와 상담해 주세요.</li></ul>`)}
+ ${card('참고문헌 및 출처',`<ol class="ref"><li>Tanner JM, Goldstein H, Whitehouse RH. Standards for children's height at ages 2–9 years allowing for height of parents. Arch Dis Child. 1970;45:755–762.</li><li>Yamamoto F, et al. Molecular genetic basis of the histo-blood group ABO system. Nature. 1990;345:229–233.</li><li>Yoshiura K, et al. A SNP in the ABCC11 gene is the determinant of human earwax type. Nat Genet. 2006;38:324–330.</li><li>Sturm RA, Larsson M. Genetics of human iris colour and patterns. Pigment Cell Melanoma Res. 2009;22:544–562.</li><li>MedlinePlus Genetics (U.S. National Library of Medicine): Color vision deficiency, RHD gene.</li></ol>`)}
+ <div class="brand">🧬 임준출육 · IMJUNCHULYUK 공식 콘텐츠</div></div>
+ <div class="acts"><button class="btn" data-act="save">📷 결과 이미지 저장하기</button><button class="btn alt" data-act="share">🔗 결과 공유하기</button><button class="btn ghost" data-act="edit">✏️ 입력 정보 수정하기</button><button class="btn ghost" data-act="reset">🔄 다시 분석하기</button></div>`;
+}
+async function snap(){
+ if(!window.html2canvas){alert('이미지 저장 도구를 불러오지 못했어요. 인터넷 연결을 확인해 주세요.');return null}
+ return html2canvas($('#report'),{scale:2,backgroundColor:'#F8F7F3',useCORS:true,windowWidth:Math.max(680,document.documentElement.clientWidth)});
+}
+document.addEventListener('click',async e=>{
+ const g=e.target.closest('[data-go]');
+ if(g){S.step=Math.max(0,Math.min(4,S.step+ +g.dataset.go));view();return}
+ const a=e.target.closest('[data-act]');if(!a)return;
+ const t=a.dataset.act;
+ if(t==='edit'){S.step=0;view()}
+ if(t==='reset'){if(confirm('입력한 정보를 모두 지우고 처음부터 다시 시작할까요?')){Object.assign(S,{step:0,sex:'',mh:'',fh:'',fam:false,m:{},f:{},ma:{},fa:{}});view()}}
+ if(t==='save'){const c=await snap();if(!c)return;c.toBlob(b=>{const u=URL.createObjectURL(b),l=document.createElement('a');l.href=u;l.download='우리아기_유전분석_리포트.png';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)},'image/png')}
+ if(t==='share'){
+  const d={title:'우리 아기 유전 연구소',text:'🧬 우리 아기 유전 연구소 · 임준출육\n엄마와 아빠를 닮은 우리 아기는 어떤 모습일까요?',url:location.href};
+  try{
+   const c=await snap();
+   if(c&&navigator.canShare){const b=await new Promise(r=>c.toBlob(r,'image/png'));const f=new File([b],'baby-genetics.png',{type:'image/png'});if(navigator.canShare({files:[f]})){await navigator.share({...d,files:[f]});return}}
+   if(navigator.share){await navigator.share(d);return}
+   await navigator.clipboard.writeText(d.text+'\n'+d.url);alert('공유 문구와 링크를 복사했어요.');
+  }catch(err){if(err&&err.name!=='AbortError'){try{await navigator.clipboard.writeText(d.text+'\n'+d.url);alert('공유 문구와 링크를 복사했어요.')}catch(x){}}}
+ }
+});
+view();
+</script>
+</body>
+</html>
